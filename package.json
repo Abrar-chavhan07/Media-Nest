@@ -1,0 +1,14 @@
+{
+  "name": "media-nest",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": ["backend", "frontend"],
+  "scripts": {
+    "dev": "concurrently -k \"npm run dev --workspace @media-nest/backend\" \"npm run dev --workspace @media-nest/frontend\"",
+    "build": "npm run build --workspace @media-nest/frontend",
+    "start": "npm start --workspace @media-nest/backend"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
