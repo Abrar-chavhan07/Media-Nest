@@ -190,9 +190,6 @@ The client authenticates with `auth: { token: '<JWT>' }` during the Socket.IO ha
 - Feed pagination uses a `(createdAt, _id)` cursor, and common access paths are indexed. For very large social graphs, replace the follower arrays with dedicated relationship collections and consider a materialized feed strategy.
 - Cloudinary is optional for text-only posts. To use image uploads, provide all three Cloudinary environment variables.
 
-## Upload to GitHub
-
-Create an empty repository on GitHub, then from this project directory run:
 
 
 Replace `YOUR_USERNAME` with your GitHub username. Check `git status` and confirm no `.env` files are staged before pushing.
